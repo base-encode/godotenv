@@ -1,3 +1,3 @@
-module github.com/joho/godotenv
+module golibs.io/godotenv
 
 go 1.13
